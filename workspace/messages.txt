@@ -1,0 +1,2 @@
+[SYSTEM] Init. Extreme mode.
+[INFO] Supervisor EXTREME online.\nt:9000\n[DOCKER] Docker not detected. Trying winget install…\n[HEART] Alive. Last: docker_install | uptime: 0s | CPU:0.0% RAM:0.0%\n[DOCKER] Install running… 0s\n[DOCKER] Installer exited 2316632107. Verifying…\n[WARN] Docker still not available. Launch Docker Desktop once if needed.\n[INFO] Seeded minimal backend to unblock.\n[STEP] Architect starting…\n[INFO] Shutdown by user. State saved.\n

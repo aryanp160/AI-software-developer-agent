@@ -1,0 +1,10 @@
+{
+  "pm": true,
+  "arch": false,
+  "senior": false,
+  "jr_done": 0,
+  "qa_runs": 0,
+  "devops": false,
+  "docs": false,
+  "errors": []
+}

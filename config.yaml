@@ -1,0 +1,25 @@
+gemini:
+  cli: C:\Users\ASUS\AppData\Roaming\npm\gemini.ps1
+  model: gemini-2.5-pro
+  role_models:
+    pm: gemini-2.5-pro
+    architect: gemini-2.5-pro
+    senior-dev: gemini-2.0-pro
+    jr-dev: gemini-2.0-flash
+    qa: gemini-2.0-flash
+    devops: gemini-2.0-pro
+    docs: gemini-2.0-flash
+    observer: gemini-2.0-flash
+    assistant: gemini-2.0-pro
+paths:
+  messages: workspace/messages.txt
+  backlog: workspace/output/backlog.json
+  architecture: workspace/output/architecture.json
+  code_dir: workspace/code
+  logs_dir: workspace/logs
+  state: workspace/state.json
+  srs: workspace/srs/spec.md
+scaling:
+  jr_max: 4
+  qa_max: 2
+loop_seconds: 3
